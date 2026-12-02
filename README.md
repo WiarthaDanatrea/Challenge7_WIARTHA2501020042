@@ -36,3 +36,6 @@
 
 ### 6. Cookie PHPSESSID di DevTools
 ![Cookie PHPSESSID](screenshots/cookie-phpsessid.png)
+
+### 7. Sesi Berakhir (Timeout 15 Menit)
+![Sesi Berakhir](screenshots/session-timeout.png)
